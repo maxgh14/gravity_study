@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eaab518ef79fa8a40a4c38aeb0fcd9ac, type: 3}
+  m_Name: SceneData
+  m_EditorClassIdentifier: 
+  scales:
+  - 1
+  - 0.9
+  - 0.8
+  - 0.7
+  - 0.6
+  - 0.5
+  - 0.4
+  - 0.3
+  - 0.2
+  - 0.1
+  normalGravity: {x: 0, y: -9.81, z: 0}
+  movieGravity: {x: 0, y: -0.981, z: 0}
+  practiceTime: 50
+  ballLifespan: 2
+  ballSpawnDelay: 0.5
+  sceneEndedDelay: 10
+  trialsPerScale: 20
+  rightHanded: 1
+  recordingInterval: 0.2
+  screenUpdateInterval: 0.2
+  subjectNumber: 
+  movieGravityOn: 0
+  turn: 0
+  ballInTheFloor: 0
+  startTime: 0
+  pickedNumbers: 
+  choices: []
+  collisions: []
+  scaleGravityPairs: []
+  fpsList: []
+  experimentOver: 0
+  experimentStarted: 0
+  practiceStarted: 0
+  questionaireOn: 0
+  protocolEnded: 0
+  ballDropped: 0
+  replacingBall: 0
+  counter: 0

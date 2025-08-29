@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &6702790623277792469
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 470599446612064971, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_DrawMeshes
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 470599446612064971, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_DebugDrawJoints
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3695516273806578937, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_CameraType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5582631287635316864, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_Size.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5759080300898397436, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.882
+      objectReference: {fileID: 0}
+    - target: {fileID: 5759080300898397436, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.1030506
+      objectReference: {fileID: 0}
+    - target: {fileID: 5759080300898397436, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.561
+      objectReference: {fileID: 0}
+    - target: {fileID: 5759080300898397436, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5299193
+      objectReference: {fileID: 0}
+    - target: {fileID: 5759080300898397436, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5759080300898397436, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.8480481
+      objectReference: {fileID: 0}
+    - target: {fileID: 5759080300898397436, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5759080300898397436, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5759080300898397436, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 116
+      objectReference: {fileID: 0}
+    - target: {fileID: 5759080300898397436, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6125362656619093745, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_UseGravity
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6197023907710520076, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6197023907710520076, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 7527969578372487499, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: far clip plane
+      value: 45
+      objectReference: {fileID: 0}
+    - target: {fileID: 7527969578372487499, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_CullingMask.m_Bits
+      value: 55
+      objectReference: {fileID: 0}
+    - target: {fileID: 8586148110271915953, guid: a79e10ef898142f44b9121fd9162388d,
+        type: 3}
+      propertyPath: m_Name
+      value: Basic XR Origin
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 3052332710703997815, guid: a79e10ef898142f44b9121fd9162388d, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a79e10ef898142f44b9121fd9162388d, type: 3}

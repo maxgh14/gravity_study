@@ -1,0 +1,94 @@
+{
+    "name": "XRNewActions",
+    "maps": [
+        {
+            "name": "XR Controller",
+            "id": "955e72c8-e8c1-452b-b8e8-24b932f9e704",
+            "actions": [
+                {
+                    "name": "Left Primary Button",
+                    "type": "Button",
+                    "id": "b9b12568-21c8-442a-a5ed-c772120974d6",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Left Secondary Button",
+                    "type": "Button",
+                    "id": "96bf81d4-f7c7-45f6-8c7e-25a96ec7e5d9",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Right Primary Button",
+                    "type": "Button",
+                    "id": "d326459d-c31a-4db4-8c6e-8bf643919e0e",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Right Secondary Button",
+                    "type": "Button",
+                    "id": "b798529b-a463-49fe-a6e2-8eb02442f8d4",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "03902607-eb4e-4d3d-a84d-2a36681e2bd9",
+                    "path": "<XRController>{LeftHand}/{PrimaryButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Left Primary Button",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6f924407-e1d3-48ad-9e1e-002c8f705927",
+                    "path": "<XRController>{LeftHand}/{SecondaryButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Left Secondary Button",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "aa1e6e24-c084-4798-ad95-1fbfc26c75a2",
+                    "path": "<XRController>{RightHand}/{PrimaryButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Right Primary Button",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3fcd98b8-f92a-44fd-ad34-b588ba50fc1e",
+                    "path": "<XRController>{RightHand}/{SecondaryButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Right Secondary Button",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
