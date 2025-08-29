@@ -1,5 +1,3 @@
-# Thesis Project
-
 ## Introduction
 
 Welcome to the documentation for my BSc thesis project. This document serves as a comprehensive guide to understanding the development and usage of the virtual environment created for the thesis project.
