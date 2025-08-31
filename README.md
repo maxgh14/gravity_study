@@ -55,6 +55,3 @@ This structured approach ensures that each participant experiences a balanced an
 4. Build and deploy the project to the Oculus Quest 2 or 3 headset.
 5. Follow the on-screen instructions to participate in the virtual environment tasks.
 
-## Conclusion
-
-This documentation provides a comprehensive overview of the thesis project "Virtual Environment Modification of Interpupillary Distance (IPD) using Unity". By following the provided instructions, users can understand the project's objectives, features, and implementation details, as well as how to set up and utilize the virtual environment for research or educational purposes.
